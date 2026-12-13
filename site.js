@@ -4,7 +4,7 @@
 const SITE = {
   name: "Martin Breitkopf",
   showTeaching: false,          // <- set to true to show the Teaching page + menu link
-  cvFile: "cv/CV_Breitkopf.pdf" // <- put your PDF in the cv/ folder with this name
+  cvFile: "cv/CV_Martin_Breitkopf_2025_ENG.pdf"
 };
 /* ============================================================ */
 

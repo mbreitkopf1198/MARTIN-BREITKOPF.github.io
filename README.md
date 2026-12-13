@@ -5,7 +5,7 @@
 - `index.html` – bio, email, office, links (search for `[` and `YOUR` placeholders).
 - `research.html` – papers; copy a `<div class="paper">` block per paper.
 - `assets/photo.jpg` – your square-ish photo (until then a placeholder shows).
-- `cv/CV_Breitkopf.pdf` – your CV; `papers/` – your PDFs.
+- `cv/CV_Martin_Breitkopf_2025_ENG.pdf` – your CV; `papers/` – your PDFs.
 - Colours: top of `style.css` (`--navy`, `--accent`).
 
 ## 2. Preview locally (VS Code)
