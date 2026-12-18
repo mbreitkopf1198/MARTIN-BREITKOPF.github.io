@@ -25,7 +25,7 @@ const SITE = {
   document.getElementById("footer").innerHTML =
     `© ${new Date().getFullYear()} ${SITE.name}`;
   // Auto-hide any section that contains no entries
-  document.querySelectorAll('section.block').forEach(s => { if (!s.querySelector('.paper')) s.hidden = true; });
+  document.querySelectorAll('section.block, div.block').forEach(s => { if (!s.querySelector('.paper, .talk')) s.hidden = true; });
   // Hidden teaching page: bounce visitors to home
   if (page === "teaching" && !SITE.showTeaching) location.replace("index.html");
 })();
